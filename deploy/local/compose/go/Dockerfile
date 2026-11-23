@@ -1,5 +1,5 @@
 # deploy/local/compose/go/Dockerfile
-FROM golang:1.27.3-alpine
+FROM golang:1.27.4-alpine
 
 # Install build dependencies
 RUN apk add --no-cache \
