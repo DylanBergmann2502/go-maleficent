@@ -1,5 +1,5 @@
 # deploy/production/compose/postgres/Dockerfile
-FROM docker.io/postgres:18
+FROM docker.io/postgres:19
 
 COPY ./deploy/production/compose/postgres/maintenance /usr/local/bin/maintenance
 RUN chmod +x /usr/local/bin/maintenance/*
